@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://utiliweb-bit.github.io/significado-dos-sonhos/sitemap.xml
