@@ -1340,6 +1340,29 @@
       .seo-note p + p{margin-top:10px}
       .seo-note p{color:var(--ink-soft);font-size:.99rem}
       .seo-note strong{color:var(--ink)}
+      /* ---------- Páginas institucionais ---------- */
+      .page-view{display:none}
+      .page-view.open{display:block}
+      .info-hero{background:var(--night-2);color:var(--night-ink);border-radius:24px;padding:36px 34px;position:relative;overflow:hidden}
+      .info-hero::before{content:"";position:absolute;inset:0;opacity:.55;pointer-events:none;background-image:radial-gradient(2px 2px at 15% 30%, #fff 50%, transparent 51%),radial-gradient(1.5px 1.5px at 70% 20%, #ffe9a8 50%, transparent 51%),radial-gradient(1.5px 1.5px at 88% 62%, #fff 50%, transparent 51%)}
+      .info-hero h2{font-size:clamp(1.9rem,5vw,2.6rem);font-weight:800;position:relative}
+      .info-hero p{position:relative;margin-top:10px;color:var(--night-soft);font-size:1.08rem;max-width:40em}
+      .info-body{margin-top:22px;max-width:860px}
+      .notice-box{background:var(--gold-soft);border:1px solid var(--gold);border-radius:var(--radius);padding:22px 24px;margin-top:18px}
+      .notice-box h3{font-size:1.2rem;margin-bottom:8px}
+      .notice-box p{color:var(--ink)}
+      .footer-nav{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.18)}
+      .footer-nav a{color:var(--night-ink);font-weight:800;text-decoration:none;font-size:1rem}
+      .footer-nav a:hover{text-decoration:underline}
+      .contact-form{display:grid;gap:14px;margin-top:6px}
+      .contact-form label{font-weight:800;display:block;margin-bottom:6px}
+      .contact-form input,.contact-form textarea{width:100%;font:inherit;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+      .contact-form textarea{resize:vertical;min-height:7rem}
+      .contact-form button{font:inherit;font-weight:800;cursor:pointer;padding:13px 22px;border-radius:999px;border:none;background:var(--accent);color:#fff;justify-self:start}
+      .contact-note{display:none;background:var(--accent-soft);border:1px solid var(--accent);border-radius:12px;padding:16px 18px}
+      .contact-note.show{display:block}
+      .github-box{background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin-top:18px}
+      .github-box p + p{margin-top:10px}
       .hidden{display:none !important}
     </style>
   </head>
@@ -1605,11 +1628,133 @@
       </main>
     </div>
 
+    <!-- ============ PÁGINAS INSTITUCIONAIS ============ -->
+    <div class="page-view" id="page-view">
+      <main class="wrap" style="padding-top:26px">
+        <button class="back-btn" id="page-back-btn" type="button">← Voltar para a página inicial</button>
+
+        <div id="page-privacidade" class="info-page hidden">
+          <div class="info-hero">
+            <h2>Política de Privacidade</h2>
+            <p>Em linguagem simples: o que este site guarda, o que ele não guarda e como funciona a publicidade de terceiros, como a do Google AdSense.</p>
+          </div>
+          <div class="info-body">
+            <div class="panel">
+              <h3>O que este site não pede de você</h3>
+              <p>Este site é gratuito e não tem cadastro. Ele não pede seu nome, seu e-mail, seu telefone nem nenhuma senha para você ler os significados.</p>
+              <p>A busca de sonhos funciona dentro do seu próprio aparelho: a frase que você escreve para procurar um significado é lida pelo navegador, na hora, e não é enviada para nós nem fica guardada como um cadastro seu.</p>
+            </div>
+            <div class="panel">
+              <h3>O que são cookies</h3>
+              <p>Cookies são arquivos bem pequenos que os sites guardam no seu navegador (no celular ou no computador). Eles servem, por exemplo, para lembrar preferências e para contar visitas.</p>
+              <p>Este site, por ser uma página simples, não cria uma conta sua e não usa cookies próprios para identificar quem você é. Mas serviços de terceiros ligados ao site — como a hospedagem da página e, quando houver, a publicidade — podem usar cookies próprios, como explicado a seguir.</p>
+            </div>
+            <div class="panel">
+              <h3>Publicidade de terceiros (Google AdSense)</h3>
+              <p>Este site pode exibir anúncios fornecidos pelo Google AdSense e por parceiros do Google. Quando isso acontecer:</p>
+              <ul>
+                <li>O Google e os parceiros dele podem usar cookies para mostrar anúncios baseados nas suas visitas a este e a outros sites.</li>
+                <li>Esses anúncios podem ser personalizados de acordo com os seus interesses, do jeito que o Google entende a partir da sua navegação.</li>
+                <li>O Google também usa os cookies para contar quantas pessoas viram ou clicaram num anúncio e para evitar fraudes.</li>
+              </ul>
+              <p>Você pode desligar a publicidade personalizada nas configurações de anúncios da sua conta do Google, procurando por “Configurações de anúncios do Google”. Também pode bloquear ou apagar cookies nas configurações do seu navegador — o site continua funcionando para leitura mesmo com os cookies bloqueados.</p>
+              <p>Nós não recebemos do Google o seu nome, o seu e-mail nem dados que identifiquem você pessoalmente. O que o dono de um site costuma ver são números gerais, como quantas visitas uma página teve.</p>
+            </div>
+            <div class="panel">
+              <h3>Links para outros sites</h3>
+              <p>Algumas páginas têm links para fora, como o repositório público do projeto no GitHub. Ao clicar e sair daqui, vale a política de privacidade do outro site, que não é controlada por nós.</p>
+            </div>
+            <div class="panel">
+              <h3>Mudanças nesta política</h3>
+              <p>Se esta política mudar, a nova versão será publicada nesta mesma página, neste mesmo endereço (#privacidade). Última atualização: dezembro de 2026.</p>
+            </div>
+            <div class="notice-box">
+              <h3>Aviso importante</h3>
+              <p>As interpretações de sonhos deste site são conteúdo cultural e de entretenimento, baseadas na tradição popular e em ideias gerais da psicologia. Elas <strong>não substituem orientação médica, psicológica ou de qualquer outro profissional de saúde</strong>. Se um sonho, uma preocupação ou um sofrimento estiver pesando na sua vida, procure um profissional de confiança.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="page-sobre" class="info-page hidden">
+          <div class="info-hero">
+            <h2>Sobre este site</h2>
+            <p>Um dicionário de sonhos gratuito, em português e em linguagem simples, para quem acorda curiosa com o que sonhou.</p>
+          </div>
+          <div class="info-body">
+            <div class="panel">
+              <h3>O que você encontra aqui</h3>
+              <p>O <strong>Significado dos Sonhos</strong> reúne 86 significados de sonhos — de cobra e dente caindo a banheiro, ex-namorado e loteria. Cada significado traz a interpretação da tradição popular, as variações mais comuns do sonho, o que a psicologia diz de forma geral e, por diversão, o bicho e as dezenas ligados ao sonho no jogo do bicho.</p>
+              <p>Você pode buscar por uma palavra só ou escrever a frase inteira do sonho, do jeito que lembra, que a busca procura os significados mais parecidos.</p>
+            </div>
+            <div class="panel">
+              <h3>Como os textos são feitos</h3>
+              <p>Os textos juntam duas fontes: a <strong>tradição popular brasileira</strong> — aquilo que as pessoas contam há gerações sobre cada sonho — e <strong>ideias gerais da psicologia</strong> sobre sonhos, sentimentos e fases da vida. Tudo reescrito em linguagem simples, sem promessas e sem tom de verdade absoluta: cada sonho também conversa com a história de quem sonhou.</p>
+            </div>
+            <div class="panel">
+              <h3>Gratuito, sem cadastro</h3>
+              <p>O site é gratuito, não pede cadastro e pode ser lido no celular ou no computador. A página pública do projeto fica no GitHub, no repositório <strong>utiliweb-bit/significado-dos-sonhos</strong> — é também por lá que você pode falar com a gente, como explicado na página de <a href="#contato" data-page="contato">Contato</a>.</p>
+            </div>
+            <div class="notice-box">
+              <h3>Sonho é cultura e entretenimento</h3>
+              <p>As interpretações deste site são conteúdo cultural e de entretenimento. Sonhos não preveem o futuro, e nenhum texto daqui substitui orientação médica, psicológica ou de outro profissional de saúde. Se algo estiver causando sofrimento, o caminho certo é procurar ajuda profissional de confiança.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="page-contato" class="info-page hidden">
+          <div class="info-hero">
+            <h2>Contato</h2>
+            <p>Quer sugerir um sonho novo, avisar de um erro ou fazer uma pergunta sobre o site? O caminho oficial é o repositório público do projeto no GitHub.</p>
+          </div>
+          <div class="info-body">
+            <div class="github-box">
+              <h3 style="font-size:1.3rem;margin-bottom:8px">Fale com a gente pelo GitHub</h3>
+              <p>O projeto fica público no GitHub, no endereço <strong>github.com/utiliweb-bit/significado-dos-sonhos</strong>. Lá, quem tem conta no GitHub pode abrir um aviso (uma “issue”) contando a sugestão ou o problema.</p>
+              <p><a href="https://github.com/utiliweb-bit/significado-dos-sonhos" target="_blank" rel="noopener">Abrir o repositório do site no GitHub →</a></p>
+              <p><strong>Atenção:</strong> o GitHub é um espaço público. Não escreva lá dados pessoais, como telefone, endereço, documentos ou informações de saúde — escreva só o que for sobre o site e os sonhos.</p>
+            </div>
+            <div class="panel" style="margin-top:18px">
+              <h3>Rascunho da sua mensagem</h3>
+              <p>Este formulário é <strong>apenas visual</strong>: ele serve para você organizar o que quer dizer antes de colar no GitHub. Ele <strong>não envia nada</strong> — ao apertar o botão, nenhuma mensagem sai do seu aparelho e nada fica guardado.</p>
+              <form class="contact-form" id="contact-form" style="margin-top:16px">
+                <div>
+                  <label for="c-nome">Seu nome ou apelido (opcional)</label>
+                  <input id="c-nome" type="text" autocomplete="off" placeholder="Como você quer ser chamada na mensagem" />
+                </div>
+                <div>
+                  <label for="c-assunto">Assunto</label>
+                  <input id="c-assunto" type="text" autocomplete="off" placeholder="Ex.: sugestão de sonho novo — sonhar com…" />
+                </div>
+                <div>
+                  <label for="c-msg">Sua mensagem</label>
+                  <textarea id="c-msg" placeholder="Escreva aqui o que você quer contar…"></textarea>
+                </div>
+                <button type="submit">Ver aviso sobre o envio</button>
+                <div class="contact-note" id="contact-note" role="status">
+                  <strong>Este formulário não envia mensagens.</strong> Ele é só um rascunho visual. Para falar com a gente de verdade, copie o que você escreveu e cole num aviso (issue) no repositório público <strong>utiliweb-bit/significado-dos-sonhos</strong>, no GitHub, pelo link acima. Não inclua dados pessoais na mensagem, porque o GitHub é público.
+                </div>
+              </form>
+            </div>
+            <div class="notice-box">
+              <h3>Antes de escrever…</h3>
+              <p>Este site não responde sobre sonhos individuais com diagnóstico nem faz orientação de saúde. As interpretações são conteúdo cultural e de entretenimento e não substituem orientação médica ou psicológica. Para questões de saúde, procure um profissional de confiança.</p>
+            </div>
+          </div>
+        </div>
+
+      </main>
+    </div>
+
     <footer>
       <div class="wrap">
+        <nav class="footer-nav" aria-label="Páginas do site">
+          <a href="#sobre" data-page="sobre">Sobre</a>
+          <a href="#privacidade" data-page="privacidade">Política de Privacidade</a>
+          <a href="#contato" data-page="contato">Contato</a>
+        </nav>
         <p><strong>Significado dos Sonhos</strong> — dicionário gratuito de sonhos em português, com interpretações baseadas na tradição popular e em ideias gerais da psicologia, escritas em linguagem simples.</p>
         <p>Buscas populares: <button type="button" data-open="cobra" style="font:inherit;background:none;border:none;color:inherit;text-decoration:underline;cursor:pointer;padding:0">sonhar com cobra</button> · <button type="button" data-open="dente" style="font:inherit;background:none;border:none;color:inherit;text-decoration:underline;cursor:pointer;padding:0">sonhar com dente caindo</button> · <button type="button" data-open="agua" style="font:inherit;background:none;border:none;color:inherit;text-decoration:underline;cursor:pointer;padding:0">sonhar com água</button> · <button type="button" data-open="dinheiro" style="font:inherit;background:none;border:none;color:inherit;text-decoration:underline;cursor:pointer;padding:0">sonhar com dinheiro</button> · <button type="button" data-open="ex" style="font:inherit;background:none;border:none;color:inherit;text-decoration:underline;cursor:pointer;padding:0">sonhar com ex</button> · <button type="button" data-open="banheiro" style="font:inherit;background:none;border:none;color:inherit;text-decoration:underline;cursor:pointer;padding:0">sonhar procurando banheiro</button></p>
-        <p>Sonhos não preveem o futuro: são um jeito de a nossa mente organizar sentimentos, lembranças e preocupações. Use este site como curiosidade e diversão.</p>
+        <p>Sonhos não preveem o futuro: são um jeito de a nossa mente organizar sentimentos, lembranças e preocupações. As interpretações deste site são conteúdo cultural e de entretenimento e não substituem orientação médica, psicológica ou de outro profissional de saúde.</p>
       </div>
     </footer>
 
@@ -3255,6 +3400,33 @@
 
       var homeView = document.getElementById("home-view");
       var dreamView = document.getElementById("dream-view");
+      var pageView = document.getElementById("page-view");
+      var PAGE_TITLES = {
+        privacidade: "Política de Privacidade | Significado dos Sonhos",
+        sobre: "Sobre | Significado dos Sonhos",
+        contato: "Contato | Significado dos Sonhos"
+      };
+      var HOME_TITLE = "Significado dos Sonhos | O que significa sonhar com cobra, dente caindo, água, dinheiro e mais — Dicionário dos Sonhos";
+
+      function showHome(){
+        dreamView.classList.remove("open");
+        pageView.classList.remove("open");
+        homeView.classList.remove("hidden");
+        try { history.replaceState(null, "", location.pathname + location.search); document.title = HOME_TITLE; } catch(e){}
+        window.scrollTo({ top: 0 });
+      }
+
+      function openPage(id){
+        if (!PAGE_TITLES[id]) return;
+        ["privacidade","sobre","contato"].forEach(function(p){
+          document.getElementById("page-" + p).classList.toggle("hidden", p !== id);
+        });
+        homeView.classList.add("hidden");
+        dreamView.classList.remove("open");
+        pageView.classList.add("open");
+        try { history.replaceState(null, "", "#" + id); document.title = PAGE_TITLES[id]; } catch(e){}
+        window.scrollTo({ top: 0 });
+      }
 
       function openDream(id){
         var d = byId(id); if (!d) return;
@@ -3294,17 +3466,29 @@
           rel.appendChild(b);
         });
         homeView.classList.add("hidden");
+        pageView.classList.remove("open");
         dreamView.classList.add("open");
         try { history.replaceState(null, "", "#" + id); document.title = d.titulo + " — significado | Significado dos Sonhos"; } catch(e){}
         window.scrollTo({ top: 0 });
       }
 
-      document.getElementById("back-btn").addEventListener("click", function(){
-        dreamView.classList.remove("open");
-        homeView.classList.remove("hidden");
-        try { history.replaceState(null, "", location.pathname + location.search); document.title = "Significado dos Sonhos | O que significa sonhar com cobra, dente caindo, água, dinheiro e mais — Dicionário dos Sonhos"; } catch(e){}
-        window.scrollTo({ top: 0 });
+      document.getElementById("back-btn").addEventListener("click", showHome);
+      document.getElementById("page-back-btn").addEventListener("click", showHome);
+
+      document.querySelectorAll("[data-page]").forEach(function(a){
+        a.addEventListener("click", function(e){
+          e.preventDefault();
+          openPage(a.getAttribute("data-page"));
+        });
       });
+
+      var contactForm = document.getElementById("contact-form");
+      if (contactForm) {
+        contactForm.addEventListener("submit", function(e){
+          e.preventDefault();
+          document.getElementById("contact-note").classList.add("show");
+        });
+      }
 
       document.querySelectorAll("[data-open]").forEach(function(b){
         b.addEventListener("click", function(){ openDream(b.getAttribute("data-open")); });
@@ -3477,6 +3661,7 @@
       /* Endereço próprio de cada sonho: #cobra, #dente... e busca vinda do Google (?busca=) */
       (function(){
         var h = (location.hash || "").replace("#","");
+        if (h && PAGE_TITLES[h]) { openPage(h); return; }
         if (h && byId(h)) { openDream(h); return; }
         var m = /[?&]busca=([^&]+)/.exec(location.search || "");
         if (m) {
@@ -3490,6 +3675,12 @@
           } catch(e){}
         }
       })();
+      window.addEventListener("hashchange", function(){
+        var h = (location.hash || "").replace("#","");
+        if (h && PAGE_TITLES[h]) { openPage(h); return; }
+        if (h && byId(h)) { openDream(h); return; }
+        if (!h) showHome();
+      });
       document.getElementById("search-form").addEventListener("submit", function(e){
         e.preventDefault();
         doSearch();
